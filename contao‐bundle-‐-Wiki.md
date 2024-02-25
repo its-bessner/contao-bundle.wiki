@@ -1,6 +1,3 @@
-
-# contao-bundle
-
 This is meant to be used for the scaffolding of new custom contao plugins. You should be familiar with custom contao-bundles in general at least.
 
 When you choose your target directory you also define the name and namespace of the plugin. So choose wisely!
